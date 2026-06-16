@@ -1,0 +1,8 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "",
+    "ANTHROPIC_BASE_URL": "https://api.anthropic.com",
+    "ANTHROPIC_CUSTOM_HEADERS": "",
+    "ANTHROPIC_MODEL": "claude-sonnet-4-20250514"
+  }
+}

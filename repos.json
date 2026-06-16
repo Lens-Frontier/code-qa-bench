@@ -1,0 +1,74 @@
+{
+  "django": {
+    "url": "https://github.com/django/django",
+    "ref": "856c915326768962806705ca7733e4abbb8f794f",
+    "description": "The Web framework for perfectionists with deadlines — full-stack Python web framework with ORM, templating, routing, and admin",
+    "enabled": true
+  },
+  "scikit_learn": {
+    "url": "https://github.com/scikit-learn/scikit-learn",
+    "ref": "f3182980c56943664f6b1ff30e8d0c436bd7139e",
+    "description": "Machine learning library with classification, regression, clustering, and preprocessing algorithms",
+    "enabled": true
+  },
+  "matplotlib": {
+    "url": "https://github.com/matplotlib/matplotlib",
+    "ref": "cc6cead68d57de8e180d1196ff8aaf501f94a821",
+    "description": "Comprehensive 2D/3D plotting library for Python with publication-quality figures",
+    "enabled": true
+  },
+  "sympy": {
+    "url": "https://github.com/sympy/sympy",
+    "ref": "693a559a44b2347d4835a35e1be1be6c12a6b082",
+    "description": "Computer algebra system for symbolic mathematics — calculus, algebra, discrete math, and more",
+    "enabled": true
+  },
+  "pytest": {
+    "url": "https://github.com/pytest-dev/pytest",
+    "ref": "8ecf49ec2807768105b05dda5461b28cdad89d03",
+    "description": "Full-featured Python testing framework with fixtures, parametrization, and plugin system",
+    "enabled": true
+  },
+  "astropy": {
+    "url": "https://github.com/astropy/astropy",
+    "ref": "30686862785c44e7f1c3cc5e69e5ad98d8cc21f4",
+    "description": "Core Python package for astronomy — coordinates, cosmology, FITS I/O, units, and tables",
+    "enabled": true
+  },
+  "flask": {
+    "url": "https://github.com/pallets/flask",
+    "ref": "2ac89889f4cc330eabd50f295dcef02828522c69",
+    "description": "Lightweight WSGI web application microframework with extensions ecosystem",
+    "enabled": false
+  },
+  "requests": {
+    "url": "https://github.com/psf/requests",
+    "ref": "ef439eb779c1eba7cbdeeeb302b11e1e061b4b7d",
+    "description": "Elegant and simple HTTP library for Python — the de facto standard for making HTTP requests",
+    "enabled": false
+  },
+  "sphinx": {
+    "url": "https://github.com/sphinx-doc/sphinx",
+    "ref": "cc7c6f435ad37bb12264f8118c8461b230e6830c",
+    "description": "Documentation generator that converts reStructuredText into HTML, PDF, and other formats",
+    "enabled": true
+  },
+  "xarray": {
+    "url": "https://github.com/pydata/xarray",
+    "ref": "92601de16105f3f4dc4f613ed4bdd88aba2708bd",
+    "description": "N-D labeled arrays and datasets — extends NumPy/pandas for multi-dimensional data",
+    "enabled": true
+  },
+  "pylint": {
+    "url": "https://github.com/pylint-dev/pylint",
+    "ref": "b715af6c5aaded9a2b62c87acfd491686288f9d7",
+    "description": "Static code analysis tool for Python — finds errors, enforces coding standards, and detects code smells",
+    "enabled": true
+  },
+  "seaborn": {
+    "url": "https://github.com/mwaskom/seaborn",
+    "ref": "32088bbc3adc611b7118e57fce6d4ed096a76a29",
+    "description": "Statistical data visualization library built on matplotlib with high-level interface",
+    "enabled": true
+  }
+}

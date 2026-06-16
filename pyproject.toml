@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "code-qa-bench"
+version = "0.1.0"
+description = "Repo-level code understanding benchmark for evaluating AI agents"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "anthropic>=0.39.0",
+    "openai>=1.0",
+    "pydantic>=2.0",
+    "click>=8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+code-qa-bench = "code_qa_bench.cli:cli"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "W", "F"]
+# E501: line too long (enforced by line-length above)
+# E302/E303: blank lines (let's not be too strict)
+ignore = ["E302", "E303"]

@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+
+# Downloaded / generated repos (large, reproducible via setup-repos & strip-repos)
+repos/
+repos_stripped/
+
+# Runtime outputs
+results/
+
+# Generated task intermediates; released task JSON files under tasks/ are tracked.
+tasks/chunks.json
+tasks/selected.json
+
+# Config with secrets — commit the example instead
+config.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Paper build artifacts
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.bbl
+paper/*.blg
+paper/review/
+
+# Temporary run/judge scripts
+*.sh
+!setup.sh
+
+# Logs and data artifacts
+logs/
+*.log
+*.tar.gz
+*.pdf
+
+# Scratch files
+experiment_commands.txt
+codeagentbench_design*.md
+tasks_backup_at_*/
+sympy_log.txt
+tests/test_client.py
